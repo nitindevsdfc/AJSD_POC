@@ -1,0 +1,35 @@
+<template>
+
+    <lightning-card title="Configuration Viewer">
+
+        <template if:true={config}>
+
+            
+            <h3>Custom Settings Values : </h3>
+            <p>Enable Validation: {config.enableValidation}</p>
+            <p>Auto Approval: {config.autoApproval}</p>
+            <p>Max Loan Amount : {config.maxLoanAmount}</p>
+
+            <hr/>
+
+            
+            <h3>Custom Labels Values : </h3>
+            <p>{config.labels}</p>
+
+            <hr/>
+
+            
+            <h3>Custom Metadata Values : </h3>
+
+            <lightning-datatable
+                key-field="Id"
+                data={config.rules}
+                columns={columns}
+                hide-checkbox-column>
+            </lightning-datatable>
+
+        </template>
+
+    </lightning-card>
+
+</template>

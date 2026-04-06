@@ -1,0 +1,19 @@
+{
+  "folders": [
+    {
+      "path": "c:/Users/LENOVO/OneDrive/Desktop/AJSD POC"
+    }
+  ],
+  "settings": {
+    "eslint.workingDirectories": [
+      "c:/Users/LENOVO/OneDrive/Desktop/AJSD POC"
+    ],
+    "eslint.validate": [
+      "javascript",
+      "typescript"
+    ],
+    "eslint.options": {
+      "overrideConfigFile": "c:\\Users\\LENOVO\\OneDrive\\Desktop\\AJSD POC\\.eslintrc.json"
+    }
+  }
+}

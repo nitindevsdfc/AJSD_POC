@@ -1,0 +1,39 @@
+<template>
+    <lightning-card title="DonateX" class="card">
+        
+        <div class="container">
+
+            <lightning-input 
+                label="Full Name" 
+                value={name} 
+                onchange={handleName} 
+                required>
+            </lightning-input>
+
+            <lightning-input 
+                label="Email" 
+                type="email"
+                value={email} 
+                onchange={handleEmail} 
+                required>
+            </lightning-input>
+
+            <lightning-input 
+                label="Amount (₹)" 
+                type="number"
+                value={amount} 
+                onchange={handleAmount} 
+                required>
+            </lightning-input>
+
+            <div class="button-container">
+                <lightning-button 
+                    label="Donate Now" 
+                    variant="brand"
+                    onclick={handleDonate}>
+                </lightning-button>
+            </div>
+
+        </div>
+    </lightning-card>
+</template>
